@@ -28,17 +28,22 @@ document.addEventListener("DOMContentLoaded", function() {
             <img src="${item.image}" alt="${item.name}" width="100" height="100" style="object-fit: cover;">
             <h4>${item.name}</h4>
             <p>Цена: ${item.price} ₽</p>
-            <button onclick="removeItem(${index})">Удалить</button>
             `;
+            const deleteBtn = document.createElement('button');
+            deleteBtn.textContent = 'Удалить';
+
+            deleteBtn.addEventListener('click', () => {
+                cart.splice(index, 1);
+                saveCart();
+                renderCart();
+            });
+
+            itemDiv.appendChild(deleteBtn);
+
             cartContainer.appendChild(itemDiv);
         });
-        totalElement.textContent = calculateTotal();
-    };
 
-    window.removeItem = (index) => {
-        cart.splice(index, 1);
-        saveCart();
-        renderCart();
+        totalElement.textContent = calculateTotal();
     };
 
     const clearCartBtn = document.getElementById('clear-cart-btn');
