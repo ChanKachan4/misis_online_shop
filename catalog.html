@@ -1,0 +1,96 @@
+<html lang="ru">
+    <head>
+        <meta charset="UTF-8">
+        <link rel="stylesheet" type="text/css" href="css\style.css">
+    </head>
+
+    <body>
+
+        <h1>Каталог</h1>
+
+        <hr>
+
+        <div class="filters">
+            <label>
+                <input type="checkbox" value="all"> Все
+            </label>
+            <label>
+                <input type="checkbox" value="tableware"> Все для кухни
+            </label>
+            <label>
+                <input type="checkbox" value="clothing"> Одежда
+            </label>
+            <label>
+                <input type="checkbox" value="accessories"> Аксессуары
+            </label>
+        </div>
+
+        <ul class="menu">
+            <li><a href="index.html">Главная</a></li>
+            <li><a href="catalog.html">Каталог</a></li>
+            <li><a href="cart.html">Корзина</a></li>
+        </ul>
+
+        <hr>
+
+        <div class="product" data-category="tableware" data-price="4360" data-name="Чайный сервиз">
+
+            <img src="images/Ceramic_Kung_Fu_Tea_Set.jpg" 
+                alt="это моя фотография" title="это моя фотография"
+                width="200" height="200"/>
+            
+            <h3>Чайный сервиз</h3>
+
+            <div class="price">4360 ₽</div>
+            
+            <button class="add-to-cart-btn">Добавить в корзину</button>
+
+            <ul>
+                <li><a href="tea_service.html">Подробнее о чайном сервизе</a></li>
+            </ul>
+
+        </div>
+
+        <div class="product" data-category="clothing" data-price="8000" data-name="Кимоно">
+
+            <img src="images/traditional_kimono.jpg"
+                alt="это моя фотография" title="это моя фотография"
+                width="200" height="200"/>
+            
+            <h3>Кимоно</h3>
+
+            <div class="price">8000 ₽</div>
+            
+            <button class="add-to-cart-btn">Добавить в корзину</button>
+
+            <ul>
+                <li><a href="kimono_men.html">Подробнее о кимоно</a></li>
+            </ul>
+
+        </div>
+
+        <div class="product" data-category="accessories" data-price="3799" data-name="Веер">
+
+            <img src="images/veer.jpg"
+                alt="это моя фотография" title="это моя фотография"
+                width="200" height="200"/>
+
+            <h3>Веер красный</h3>
+
+            <div class="price">3799 ₽</div>
+            
+            <button class="add-to-cart-btn">Добавить в корзину</button>
+
+            <ul>
+                <li><a href="veer_red.html">Подробнее о веере</a></li>
+            </ul>
+
+        </div>
+
+        <hr>
+
+        <p>© Все права защищены</p>
+
+        <script src="js/catalog.js"></script>
+    </body>
+</html>

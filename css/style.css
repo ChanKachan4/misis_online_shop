@@ -1,0 +1,105 @@
+body {
+
+color: blue;
+
+background: #f8f9fa;
+
+}
+
+ 
+
+h1 {
+
+text-align: center;
+
+}
+
+
+
+.menu {
+    list-style-type: none;
+
+    padding-left: 5px;
+}
+
+.menu a {
+    color: rgb(14, 63, 14);
+
+    font-size: 20px;
+
+    font-style: italic;
+
+    text-decoration: none; /* убирает поддчеркивание */
+
+}
+
+h3
+{
+    color: black;
+
+    font-size: 18px;
+
+    font-weight: 400;
+
+    background-color: azure;
+}
+
+.description{
+    color: rgb(196, 22, 22);
+
+    font-size: 16px;
+
+    font-weight: 400;
+
+    line-height: 24px;
+
+    text-align: left;
+}
+
+.characteristic{
+    color: blueviolet;
+
+    font-size: 16px;
+
+    font-variant: small-caps;
+
+    line-height: 28px;
+
+    list-style: none;
+    
+    margin: 0; /* внешний отсуп */
+    padding: 0; /* внутренний отсутп */
+
+}
+
+.characteristic li {
+    background-image: url("../images/cat.jpg");
+
+    background-repeat: no-repeat;
+    background-size: 20px 20px;
+    background-position: 0 4px;
+    padding-left: 30px;
+}
+
+/* Стили для корзины */
+.cart-item {
+    border: 1px solid #ddd;
+    padding: 10px;
+    margin: 10px 0;
+    border-radius: 5px;
+}
+
+.cart-item img {
+    float: left;
+    margin-right: 15px;
+}
+
+#cart-actions {
+    margin-top: 20px;
+}
+
+#cart-actions button {
+    margin-right: 10px;
+    padding: 10px 20px;
+    font-size: 16px;
+}
